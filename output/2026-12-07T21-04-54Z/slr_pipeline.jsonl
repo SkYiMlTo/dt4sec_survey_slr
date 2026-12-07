@@ -1,0 +1,88 @@
+{"ts": "2026-12-07T21:04:54.823784+00:00", "level": "INFO", "logger": "slr.pipeline", "msg": "============================================================"}
+{"ts": "2026-12-07T21:04:54.824684+00:00", "level": "INFO", "logger": "slr.pipeline", "msg": "SLR PIPELINE START"}
+{"ts": "2026-12-07T21:04:54.826264+00:00", "level": "INFO", "logger": "slr.pipeline", "msg": "Query: (\"Digital Twin\" OR \"Digital Twins\") AND (\"cyberattack\" OR \"cyberattacks\" OR \"cyber attack\" OR \"cyber attacks\" OR \"cybersecurity\" OR \"cyber-security\") AND (\"internet of things\" OR \"IoT\" OR \"CPS\" OR \"cyber-physical systems\")"}
+{"ts": "2026-12-07T21:04:54.827218+00:00", "level": "INFO", "logger": "slr.pipeline", "msg": "Run directory: output/2026-12-07T21-04-54Z"}
+{"ts": "2026-12-07T21:04:54.828029+00:00", "level": "INFO", "logger": "slr.pipeline", "msg": "============================================================"}
+{"ts": "2026-12-07T21:04:54.829072+00:00", "level": "INFO", "logger": "slr.pipeline", "msg": "[Stage 1/5] Extracting from databases …"}
+{"ts": "2026-12-07T21:04:54.831492+00:00", "level": "INFO", "logger": "slr.extractors.acm_digital_library", "msg": "Starting ACM DL extraction (API mode)"}
+{"ts": "2026-12-07T21:04:54.832967+00:00", "level": "INFO", "logger": "slr.extractors.springer_link", "msg": "Springer — using Open Access API"}
+{"ts": "2026-12-07T21:04:54.833205+00:00", "level": "INFO", "logger": "slr.extractors.computer_org", "msg": "Starting Computer.org extraction"}
+{"ts": "2026-12-07T21:04:54.836107+00:00", "level": "WARNING", "logger": "slr.extractors.ieee_xplore", "msg": "IEEE Xplore extractor disabled: IEEE_API_KEY not set. Obtain a free key at https://developer.ieee.org/"}
+{"ts": "2026-12-07T21:04:54.837299+00:00", "level": "INFO", "logger": "slr.extractors.semantic_scholar", "msg": "Starting Semantic Scholar extraction"}
+{"ts": "2026-12-07T21:04:54.839771+00:00", "level": "INFO", "logger": "slr.pipeline", "msg": "[Stage 1] ieee_xplore                    -> 0 articles"}
+{"ts": "2026-12-07T21:04:54.839959+00:00", "level": "INFO", "logger": "slr.extractors.semantic_scholar", "msg": "Semantic Scholar — authenticated (higher rate limit)"}
+{"ts": "2026-12-07T21:04:54.841193+00:00", "level": "INFO", "logger": "slr.extractors.semantic_scholar", "msg": "Semantic Scholar — simplifying complex boolean query to: '\"digital twin\" cybersecurity IoT'"}
+{"ts": "2026-12-07T21:04:55.061409+00:00", "level": "WARNING", "logger": "slr.extractors.acm_digital_library", "msg": "ACM DL is protected by Cloudflare. Falling back to CrossRef API for ACM papers (DOI prefix 10.1145)."}
+{"ts": "2026-12-07T21:04:55.062348+00:00", "level": "INFO", "logger": "slr.extractors.acm_digital_library", "msg": "ACM CrossRef fallback — querying CrossRef for ACM papers …"}
+{"ts": "2026-12-07T21:04:56.742786+00:00", "level": "INFO", "logger": "slr.extractors.semantic_scholar", "msg": "Semantic Scholar — fetched 100/8604 articles (offset=100)"}
+{"ts": "2026-12-07T21:04:56.866007+00:00", "level": "INFO", "logger": "slr.extractors.acm_digital_library", "msg": "ACM CrossRef — page 1: 50 items fetched (50 total so far, 40416 available)"}
+{"ts": "2026-12-07T21:04:58.158572+00:00", "level": "INFO", "logger": "slr.extractors.acm_digital_library", "msg": "ACM CrossRef — page 2: 50 items fetched (100 total so far, 40416 available)"}
+{"ts": "2026-12-07T21:05:00.713212+00:00", "level": "INFO", "logger": "slr.extractors.acm_digital_library", "msg": "ACM CrossRef — page 3: 50 items fetched (150 total so far, 40416 available)"}
+{"ts": "2026-12-07T21:05:02.246407+00:00", "level": "INFO", "logger": "slr.extractors.acm_digital_library", "msg": "ACM CrossRef — page 4: 50 items fetched (200 total so far, 40416 available)"}
+{"ts": "2026-12-07T21:05:04.340113+00:00", "level": "INFO", "logger": "slr.extractors.acm_digital_library", "msg": "ACM CrossRef — page 5: 50 items fetched (236 total so far, 40416 available)"}
+{"ts": "2026-12-07T21:05:05.474932+00:00", "level": "INFO", "logger": "slr.extractors.acm_digital_library", "msg": "ACM CrossRef — page 6: 50 items fetched (286 total so far, 40416 available)"}
+{"ts": "2026-12-07T21:05:07.005128+00:00", "level": "INFO", "logger": "slr.extractors.acm_digital_library", "msg": "ACM CrossRef — page 7: 50 items fetched (336 total so far, 40416 available)"}
+{"ts": "2026-12-07T21:05:07.667637+00:00", "level": "INFO", "logger": "slr.extractors.semantic_scholar", "msg": "Semantic Scholar — fetched 200/8604 articles (offset=200)"}
+{"ts": "2026-12-07T21:05:08.054305+00:00", "level": "INFO", "logger": "slr.extractors.acm_digital_library", "msg": "ACM CrossRef — page 8: 50 items fetched (386 total so far, 40416 available)"}
+{"ts": "2026-12-07T21:05:09.170811+00:00", "level": "INFO", "logger": "slr.extractors.semantic_scholar", "msg": "Semantic Scholar — fetched 300/8604 articles (offset=300)"}
+{"ts": "2026-12-07T21:05:09.641218+00:00", "level": "INFO", "logger": "slr.extractors.acm_digital_library", "msg": "ACM CrossRef — page 9: 50 items fetched (436 total so far, 40416 available)"}
+{"ts": "2026-12-07T21:05:11.043715+00:00", "level": "INFO", "logger": "slr.extractors.acm_digital_library", "msg": "ACM CrossRef — page 10: 50 items fetched (486 total so far, 40416 available)"}
+{"ts": "2026-12-07T21:05:12.149473+00:00", "level": "INFO", "logger": "slr.extractors.acm_digital_library", "msg": "ACM CrossRef — page 11: 50 items fetched (536 total so far, 40416 available)"}
+{"ts": "2026-12-07T21:05:13.616756+00:00", "level": "INFO", "logger": "slr.extractors.acm_digital_library", "msg": "ACM CrossRef — page 12: 50 items fetched (586 total so far, 40416 available)"}
+{"ts": "2026-12-07T21:05:15.101699+00:00", "level": "INFO", "logger": "slr.extractors.acm_digital_library", "msg": "ACM CrossRef — page 13: 50 items fetched (636 total so far, 40416 available)"}
+{"ts": "2026-12-07T21:05:16.151572+00:00", "level": "INFO", "logger": "slr.extractors.acm_digital_library", "msg": "ACM CrossRef — page 14: 50 items fetched (686 total so far, 40416 available)"}
+{"ts": "2026-12-07T21:05:17.246642+00:00", "level": "INFO", "logger": "slr.extractors.acm_digital_library", "msg": "ACM CrossRef — page 15: 50 items fetched (736 total so far, 40416 available)"}
+{"ts": "2026-12-07T21:05:18.680416+00:00", "level": "INFO", "logger": "slr.extractors.acm_digital_library", "msg": "ACM CrossRef — page 16: 50 items fetched (786 total so far, 40416 available)"}
+{"ts": "2026-12-07T21:05:19.774104+00:00", "level": "INFO", "logger": "slr.extractors.acm_digital_library", "msg": "ACM CrossRef — page 17: 50 items fetched (836 total so far, 40416 available)"}
+{"ts": "2026-12-07T21:05:21.444387+00:00", "level": "INFO", "logger": "slr.extractors.acm_digital_library", "msg": "ACM CrossRef — page 18: 50 items fetched (886 total so far, 40416 available)"}
+{"ts": "2026-12-07T21:05:22.719408+00:00", "level": "INFO", "logger": "slr.extractors.acm_digital_library", "msg": "ACM CrossRef — page 19: 50 items fetched (936 total so far, 40416 available)"}
+{"ts": "2026-12-07T21:05:24.265990+00:00", "level": "INFO", "logger": "slr.extractors.acm_digital_library", "msg": "ACM CrossRef — page 20: 50 items fetched (986 total so far, 40416 available)"}
+{"ts": "2026-12-07T21:05:24.266981+00:00", "level": "INFO", "logger": "slr.extractors.acm_digital_library", "msg": "ACM CrossRef fallback — collected 986 articles"}
+{"ts": "2026-12-07T21:05:24.292216+00:00", "level": "INFO", "logger": "slr.extractors.acm_digital_library", "msg": "Saved 986 raw articles -> acm_digital_library.json"}
+{"ts": "2026-12-07T21:05:24.294435+00:00", "level": "INFO", "logger": "slr.pipeline", "msg": "[Stage 1] acm_digital_library            -> 986 articles"}
+{"ts": "2026-12-07T21:05:28.891488+00:00", "level": "INFO", "logger": "slr.extractors.computer_org", "msg": "Computer.org — scraping page 1"}
+{"ts": "2026-12-07T21:05:31.954873+00:00", "level": "INFO", "logger": "slr.extractors.semantic_scholar", "msg": "Semantic Scholar — fetched 400/8604 articles (offset=400)"}
+{"ts": "2026-12-07T21:05:33.215296+00:00", "level": "INFO", "logger": "slr.extractors.semantic_scholar", "msg": "Semantic Scholar — fetched 500/8604 articles (offset=500)"}
+{"ts": "2026-12-07T21:05:34.976039+00:00", "level": "INFO", "logger": "slr.extractors.semantic_scholar", "msg": "Semantic Scholar — fetched 600/8604 articles (offset=600)"}
+{"ts": "2026-12-07T21:05:39.705077+00:00", "level": "INFO", "logger": "slr.extractors.semantic_scholar", "msg": "Semantic Scholar — fetched 700/8604 articles (offset=700)"}
+{"ts": "2026-12-07T21:05:39.854284+00:00", "level": "INFO", "logger": "slr.extractors.computer_org", "msg": "Computer.org — scraping page 2"}
+{"ts": "2026-12-07T21:05:50.448763+00:00", "level": "INFO", "logger": "slr.extractors.computer_org", "msg": "Computer.org — scraping page 3"}
+{"ts": "2026-12-07T21:05:53.838611+00:00", "level": "INFO", "logger": "slr.extractors.computer_org", "msg": "Computer.org — collected 223 articles"}
+{"ts": "2026-12-07T21:05:53.839919+00:00", "level": "INFO", "logger": "slr.extractors.computer_org", "msg": "Computer.org CrossRef — looking up DOIs for 223 articles …"}
+{"ts": "2026-12-07T21:06:26.201662+00:00", "level": "WARNING", "logger": "slr.extractors.semantic_scholar", "msg": "Semantic Scholar rate-limited (429), attempt 1/5. Backing off 5s … (body: {\"message\": \"Too Many Requests. Please wait and try again or apply for a key for higher rate limits. https://www.semanticscholar.org/product/api#api-key-form\", \"code\": \"429\"})"}
+{"ts": "2026-12-07T21:06:32.108853+00:00", "level": "INFO", "logger": "slr.extractors.semantic_scholar", "msg": "Semantic Scholar — fetched 800/8604 articles (offset=800)"}
+{"ts": "2026-12-07T21:06:36.940248+00:00", "level": "INFO", "logger": "slr.extractors.semantic_scholar", "msg": "Semantic Scholar — fetched 900/8604 articles (offset=900)"}
+{"ts": "2026-12-07T21:06:38.990308+00:00", "level": "INFO", "logger": "slr.extractors.semantic_scholar", "msg": "Semantic Scholar — fetched 1000/8604 articles (offset=1000)"}
+{"ts": "2026-12-07T21:06:39.478314+00:00", "level": "ERROR", "logger": "slr.extractors.semantic_scholar", "msg": "Semantic Scholar API error at offset 1000: 400 Client Error: Bad Request for url: https://api.semanticscholar.org/graph/v1/paper/search?query=%22digital+twin%22+cybersecurity+IoT&fields=title%2Cauthors%2Cyear%2CexternalIds%2Cabstract&offset=1000&limit=100"}
+{"ts": "2026-12-07T21:06:39.479255+00:00", "level": "INFO", "logger": "slr.extractors.semantic_scholar", "msg": "Semantic Scholar — collected 1000 articles"}
+{"ts": "2026-12-07T21:06:39.515549+00:00", "level": "INFO", "logger": "slr.extractors.semantic_scholar", "msg": "Saved 1000 raw articles -> semantic_scholar.json"}
+{"ts": "2026-12-07T21:06:39.517974+00:00", "level": "INFO", "logger": "slr.pipeline", "msg": "[Stage 1] semantic_scholar               -> 1000 articles"}
+{"ts": "2026-12-07T21:06:58.383002+00:00", "level": "INFO", "logger": "slr.extractors.springer_link", "msg": "Springer — collected 1785 articles"}
+{"ts": "2026-12-07T21:06:58.458144+00:00", "level": "INFO", "logger": "slr.extractors.springer_link", "msg": "Saved 1785 raw articles -> springer_link.json"}
+{"ts": "2026-12-07T21:06:58.459800+00:00", "level": "INFO", "logger": "slr.pipeline", "msg": "[Stage 1] springer_link                  -> 1785 articles"}
+{"ts": "2026-12-07T21:10:35.880876+00:00", "level": "INFO", "logger": "slr.extractors.computer_org", "msg": "CrossRef enriched 203/223 articles with DOIs"}
+{"ts": "2026-12-07T21:10:35.883025+00:00", "level": "INFO", "logger": "slr.extractors.computer_org", "msg": "Computer.org — DOI enrichment complete: 206/223 articles have DOIs"}
+{"ts": "2026-12-07T21:10:35.888844+00:00", "level": "INFO", "logger": "slr.extractors.computer_org", "msg": "Saved 223 raw articles -> computer_org.json"}
+{"ts": "2026-12-07T21:10:35.890492+00:00", "level": "INFO", "logger": "slr.pipeline", "msg": "[Stage 1] computer_org                   -> 223 articles"}
+{"ts": "2026-12-07T21:10:35.891883+00:00", "level": "INFO", "logger": "slr.pipeline", "msg": "[Stage 1] Total raw articles: 3994"}
+{"ts": "2026-12-07T21:10:35.892789+00:00", "level": "INFO", "logger": "slr.pipeline", "msg": "[Stage 2/5] Deduplicating …"}
+{"ts": "2026-12-07T21:10:58.356955+00:00", "level": "INFO", "logger": "slr.processors.deduplicator", "msg": "Deduplication: 3994 in -> 3868 out (126 dropped: 74 DOI-exact, 19 title-exact, 33 title-fuzzy)"}
+{"ts": "2026-12-07T21:10:58.443537+00:00", "level": "INFO", "logger": "slr.pipeline", "msg": "[Stage 3/5] Filtering articles without valid DOIs …"}
+{"ts": "2026-12-07T21:10:58.447355+00:00", "level": "INFO", "logger": "slr.processors.doi_filter", "msg": "DOI filter: 3868 in -> 3825 out (43 rejected: missing: 43)"}
+{"ts": "2026-12-07T21:10:58.524763+00:00", "level": "INFO", "logger": "slr.pipeline", "msg": "[Stage 4/5] Exporting results …"}
+{"ts": "2026-12-07T21:10:58.621437+00:00", "level": "INFO", "logger": "slr.exporters.csv_exporter", "msg": "CSV exported: articles_final.csv (3825 articles)"}
+{"ts": "2026-12-07T21:11:00.254851+00:00", "level": "INFO", "logger": "slr.exporters.excel_exporter", "msg": "Excel exported: articles_final.xlsx (3825 articles)"}
+{"ts": "2026-12-07T21:11:00.255970+00:00", "level": "INFO", "logger": "slr.pipeline", "msg": "[Stage 5/5] Generating visualizations …"}
+{"ts": "2026-12-07T21:11:00.583346+00:00", "level": "INFO", "logger": "matplotlib.font_manager", "msg": "Failed to extract font properties from /usr/share/fonts/truetype/noto/NotoColorEmoji.ttf: In FT2Font: Can not load face (unknown file format; error code 0x2)"}
+{"ts": "2026-12-07T21:11:00.605784+00:00", "level": "INFO", "logger": "matplotlib.font_manager", "msg": "generated new fontManager"}
+{"ts": "2026-12-07T21:11:00.898501+00:00", "level": "INFO", "logger": "matplotlib.category", "msg": "Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting."}
+{"ts": "2026-12-07T21:11:00.900118+00:00", "level": "INFO", "logger": "matplotlib.category", "msg": "Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting."}
+{"ts": "2026-12-07T21:11:01.137192+00:00", "level": "INFO", "logger": "slr.visualization.years_chart", "msg": "Years chart saved: plt_publications_per_year.png"}
+{"ts": "2026-12-07T21:11:01.389060+00:00", "level": "INFO", "logger": "slr.visualization.authors_chart", "msg": "Authors chart saved: plt_top_authors.png"}
+{"ts": "2026-12-07T21:11:01.390265+00:00", "level": "INFO", "logger": "slr.pipeline", "msg": "============================================================"}
+{"ts": "2026-12-07T21:11:01.391085+00:00", "level": "INFO", "logger": "slr.pipeline", "msg": "SLR PIPELINE COMPLETE"}
+{"ts": "2026-12-07T21:11:01.392001+00:00", "level": "INFO", "logger": "slr.pipeline", "msg": "  Raw articles collected : 3994"}
+{"ts": "2026-12-07T21:11:01.392818+00:00", "level": "INFO", "logger": "slr.pipeline", "msg": "  After deduplication    : 3868"}
+{"ts": "2026-12-07T21:11:01.393584+00:00", "level": "INFO", "logger": "slr.pipeline", "msg": "  After DOI filter       : 3825"}
+{"ts": "2026-12-07T21:11:01.394630+00:00", "level": "INFO", "logger": "slr.pipeline", "msg": "  Output directory       : output/2026-12-07T21-04-54Z/articleSelection/step4_export"}
+{"ts": "2026-12-07T21:11:01.395469+00:00", "level": "INFO", "logger": "slr.pipeline", "msg": "============================================================"}
